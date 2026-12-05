@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-fixed":"#092005","on-secondary-fixed":"#410001","on-primary-fixed":"#261900","on-secondary":"#690002","on-tertiary":"#1f3617","secondary-fixed-dim":"#ffb4a9","on-error":"#690005","on-background":"#ece0d8","outline":"#9b8f7e","on-surface-variant":"#d2c5b1","inverse-on-surface":"#352f2a","surface-container-low":"#201b16","on-tertiary-container":"#253d1d","on-error-container":"#ffdad6","tertiary-fixed-dim":"#b2cfa4","outline-variant":"#4e4637","background":"#17120e","secondary":"#ffb4a9","primary-container":"#c59a3f","error":"#ffb4ab","error-container":"#93000a","tertiary":"#b2cfa4","inverse-primary":"#7a5900","secondary-fixed":"#ffdad5","on-tertiary-fixed-variant":"#344d2c","surface-container-lowest":"#120d09","primary":"#efc061","primary-fixed":"#ffdea3","on-surface":"#ece0d8","inverse-surface":"#ece0d8","surface-dim":"#17120e","on-secondary-fixed-variant":"#8a1c14","on-primary":"#402d00","surface-container":"#241f19","surface":"#17120e","tertiary-fixed":"#cdebbe","on-primary-fixed-variant":"#5d4200","surface-container-highest":"#3a342e","secondary-container":"#8a1c14","surface-tint":"#efc061","primary-fixed-dim":"#efc061","surface-bright":"#3e3832","surface-variant":"#3a342e","surface-container-high":"#2f2923","tertiary-container":"#8ca87f","on-primary-container":"#493400","on-secondary-container":"#ff9a8c"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","space-lg":"1.25rem","space-md":"0.75rem","margin":"1.5rem","space-sm":"0.5rem","space-xl":"2rem","gutter":"1rem"},"fontFamily":{"headline-sm":["Domine"],"label-numeric-lg":["Space Grotesk"],"label-numeric-md":["Space Grotesk"],"headline-lg":["Domine"],"body-sm":["\"Source Sans 3\""],"label-tactical":["Space Grotesk"],"headline-md":["Domine"],"body-lg":["\"Source Sans 3\""],"body-md":["\"Source Sans 3\""],"display-hero":["Domine"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"700"}],"label-numeric-lg":["18px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-numeric-md":["14px",{"lineHeight":"18px","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-tactical":["11px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"0.01em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-hero":["48px",{"lineHeight":"56px","letterSpacing":"0.04em","fontWeight":"700"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_8px_24px_rgba(0,0,0,0.8)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg shrink-0"><a class="flex items-center gap-space-sm group text-left" data-path="home-store" href="#"><div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary group-hover:text-primary-fixed transition-colors"><span class="material-symbols-outlined text-[24px]">fort</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-primary group-hover:text-primary-fixed transition-colors leading-none">Stronghold</span><span class="font-label-tactical text-label-tactical uppercase tracking-widest text-on-surface-variant leading-tight">Gaming Hub</span></div></a></div><div class="hidden xl:flex items-center flex-1 max-w-xl mx-space-md"><div class="relative w-full"><span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px] pointer-events-none">search</span><input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline text-body-sm font-body-sm pl-11 pr-space-md py-space-sm rounded focus:outline-none focus:bg-surface-container transition-all" placeholder="Search games, expansions, demos (e.g. Crusader Definitive, Warlords)..." type="text"/></div></div><div class="flex items-center gap-space-md shrink-0"><button class="relative p-space-sm rounded bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">favorite</span><span class="absolute -top-1 -right-1 bg-secondary-container text-on-secondary-container font-label-numeric-md text-[10px] px-1.5 py-0.5 rounded-full font-bold">4</span></button><button class="relative p-space-sm rounded bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">download</span><span class="absolute -top-1 -right-1 bg-tertiary-container text-on-tertiary-container font-label-numeric-md text-[10px] px-1.5 py-0.5 rounded-full font-bold">1</span></button><div class="flex items-center gap-space-sm pl-space-sm bg-surface-container-low p-space-xs rounded hover:bg-surface-container transition-colors cursor-pointer"><div class="text-right hidden sm:block pr-space-xs"><p class="font-label-numeric-md text-label-numeric-md text-primary leading-tight">Lord Commander</p><p class="font-label-tactical text-label-tactical text-on-surface-variant uppercase leading-none">Level 24 Keep Master</p></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">arrow_drop_down</span></div></div></div><div class="bg-surface-container-low/90 backdrop-blur-md px-gutter"><nav class="flex items-center gap-space-lg overflow-x-auto py-space-xs" data-active-classes="text-primary font-headline-sm"><a class="font-body-md text-body-md whitespace-nowrap text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="home-store" href="#">Home / Store</a><a class="font-body-md text-body-md whitespace-nowrap text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="all-games" href="#">All Games</a><a class="font-body-md text-body-md whitespace-nowrap text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="stronghold-series" href="#">Stronghold Series</a><a class="font-body-md text-body-md whitespace-nowrap text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="crusader-series" href="#">Crusader Series</a><a class="font-body-md text-body-md whitespace-nowrap text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="free-games-demos" href="#">Free Games &amp; Demos</a><a class="font-body-md text-body-md whitespace-nowrap text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="news-updates" href="#">News &amp; Updates</a><a class="font-body-md text-body-md whitespace-nowrap text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="community-guides" href="#">Community Guides</a></nav></div></header><main class="w-full pt-20 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- ========================================== -->
+<!-- HERO BANNER (Bleeds under app shell header) -->
+<!-- ========================================== -->
+<section class="relative w-full -mt-20 overflow-hidden bg-surface-container-lowest">
+<!-- Cinematic Visual Background with Atmospheric Scrims -->
+<div class="absolute inset-0 bg-cover bg-center mix-blend-lighten opacity-40 scale-105 transition-transform duration-1000 ease-out hover:scale-100" data-alt="Epic cinematic medieval castle siege at dusk with towering stone ramparts, trebuchets hurling burning pitch into night sky, crusader standards fluttering on stone towers, desert dunes and soldiers clash under a dramatic amber sky, AAA real-time strategy key art, tactile textures and dark gritty lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBjOLASMqJC3a9vpKII9KXjIDw_yaIbCkQh9OaQUPGHEzq2mhx0kXRm1r3MzRlOwv-VYAnhfc3azqCQD3il28CcUyKro2dmVYBcOJNBYWqfj7uJcSyr-0saQKg4_zhzSlgQRGGw7Yn986H3Epj9aQonMLTn8zPGJ8Vuiymo19BaaGiLwAJByRSef1hvIp1SQ_XZz_mmnsXG618pb5ikkbHIRONqQBNvhvE83IgmAWA')">
+</div>
+<!-- Gradient Vignette & Mood Layers -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/85 to-surface-container-lowest/80 pointer-events-none"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-transparent to-surface pointer-events-none"></div>
+<!-- Ambient Embers Overlay (CSS SVG Animation) -->
+<div class="absolute inset-0 pointer-events-none opacity-30">
+<svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+<circle cx="15%" cy="30%" fill="#efc061" opacity="0.6" r="2">
+<animate attributename="cy" dur="9s" from="110%" repeatcount="indefinite" to="-10%"></animate>
+<animate attributename="opacity" dur="9s" repeatcount="indefinite" values="0;0.8;0"></animate>
+</circle>
+<circle cx="45%" cy="80%" fill="#ffb4a9" opacity="0.4" r="3">
+<animate attributename="cy" dur="13s" from="110%" repeatcount="indefinite" to="-10%"></animate>
+<animate attributename="opacity" dur="13s" repeatcount="indefinite" values="0;0.6;0"></animate>
+</circle>
+<circle cx="75%" cy="60%" fill="#efc061" opacity="0.7" r="1.5">
+<animate attributename="cy" dur="11s" from="110%" repeatcount="indefinite" to="-10%"></animate>
+<animate attributename="opacity" dur="11s" repeatcount="indefinite" values="0;1;0"></animate>
+</circle>
+<circle cx="88%" cy="40%" fill="#ffdea3" opacity="0.5" r="2.5">
+<animate attributename="cy" dur="15s" from="110%" repeatcount="indefinite" to="-10%"></animate>
+<animate attributename="opacity" dur="15s" repeatcount="indefinite" values="0;0.7;0"></animate>
+</circle>
+</svg>
+</div>
+<!-- Hero Content Container -->
+<div class="relative z-10 max-w-7xl mx-auto px-gutter pt-36 pb-space-xl flex flex-col items-center text-center">
+<!-- Faction Banner & Tactile Crest -->
+<div class="inline-flex items-center gap-space-sm px-space-md py-1 rounded bg-surface-container-high/90 text-primary shadow-lg mb-space-lg">
+<span class="material-symbols-outlined text-[18px]">swords</span>
+<span class="font-label-tactical text-label-tactical uppercase tracking-widest text-primary-fixed">The Definitive Medieval Siege Anthology</span>
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<!-- Main Headline with Illumination Accents -->
+<h1 class="font-display-hero text-display-hero uppercase text-on-surface tracking-wider max-w-4xl drop-shadow-2xl">
+        Enter the World of <span class="text-primary drop-shadow-[0_2px_18px_rgba(239,192,97,0.45)]">Stronghold</span>
+</h1>
+<!-- Cinematic Subtitle -->
+<p class="font-headline-md text-headline-md text-on-surface-variant max-w-2xl mt-space-sm font-normal">
+        Build Your Kingdom. Command Your Army. Defend Your Fortress.
+      </p>
+<!-- Tactical Call to Action Group -->
+<div class="flex flex-wrap items-center justify-center gap-space-md mt-space-xl">
+<a class="px-space-xl py-space-md rounded bg-primary text-on-primary font-headline-sm text-headline-sm uppercase tracking-wider hover:bg-primary-fixed transition-all duration-200 shadow-xl flex items-center gap-space-sm group" href="#games-catalog">
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:rotate-45">castle</span>
+<span>Explore Franchise (11 Titles)</span>
+</a>
+<a class="px-space-xl py-space-md rounded bg-surface-container-high/90 text-on-surface hover:text-primary font-headline-sm text-headline-sm uppercase tracking-wider hover:bg-surface-container-highest transition-all duration-200 shadow-lg flex items-center gap-space-sm" href="#free-to-play">
+<span class="material-symbols-outlined text-[20px] text-tertiary">download_for_offline</span>
+<span>Discover Free Games &amp; Demos</span>
+</a>
+</div>
+<!-- Quick Strategic Pillars Strip -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-space-md w-full max-w-5xl mt-space-xl pt-space-lg">
+<div class="flex items-center gap-space-sm bg-surface-container-low/80 backdrop-blur-md p-space-md rounded text-left shadow-md">
+<div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">auto_awesome</span>
+</div>
+<div>
+<p class="font-label-numeric-md text-label-numeric-md text-on-surface">4K Remasters</p>
+<p class="font-body-sm text-body-sm text-outline">Definitive 2023/24 Engines</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low/80 backdrop-blur-md p-space-md rounded text-left shadow-md">
+<div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[22px]">groups</span>
+</div>
+<div>
+<p class="font-label-numeric-md text-label-numeric-md text-on-surface">Active Multiplayer</p>
+<p class="font-body-sm text-body-sm text-outline">Global Skirmish Ladders</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low/80 backdrop-blur-md p-space-md rounded text-left shadow-md">
+<div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">verified_user</span>
+</div>
+<div>
+<p class="font-label-numeric-md text-label-numeric-md text-on-surface">Authorized Repos</p>
+<p class="font-body-sm text-body-sm text-outline">Verified Steam &amp; GOG</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low/80 backdrop-blur-md p-space-md rounded text-left shadow-md">
+<div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[22px]">shield_with_heart</span>
+</div>
+<div>
+<p class="font-label-numeric-md text-label-numeric-md text-on-surface">100% Free Demos</p>
+<p class="font-body-sm text-body-sm text-outline">Official Trials &amp; Free MMO</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- FRANCHISE HIGHLIGHT: SPOTLIGHT BANNER -->
+<!-- ========================================== -->
+<section class="max-w-7xl mx-auto px-gutter py-space-xl w-full">
+<div class="relative rounded-xl overflow-hidden bg-surface-container-low p-space-lg lg:p-space-xl shadow-2xl">
+<!-- Medieval Ornamental Backdrop Layer -->
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container to-surface-container-lowest opacity-90"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Visual Showcase Column -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs text-primary font-label-tactical text-label-tactical uppercase tracking-widest">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+            Featured Double Remaster Spotlight
+          </div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface leading-tight">
+            The Golden Age of Siege RTS Remastered
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Experience the original 2001 classic and desert warfare masterpiece rebuilt from source code with 4K assets, reconstructed soundtracks, Steam Workshop modding support, and all-new 14-mission narrative campaigns designed by Firefly co-founders Simon Bradbury and Eric Ouellette.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md pt-space-sm">
+<div class="bg-surface-container-high/60 p-space-sm rounded">
+<span class="font-label-numeric-lg text-label-numeric-lg text-primary block">4K UHD</span>
+<span class="font-body-sm text-body-sm text-outline">Modern Display Scaling</span>
+</div>
+<div class="bg-surface-container-high/60 p-space-sm rounded">
+<span class="font-label-numeric-lg text-label-numeric-lg text-tertiary block">Workshop</span>
+<span class="font-body-sm text-body-sm text-outline">Community Maps &amp; Sieges</span>
+</div>
+<div class="bg-surface-container-high/60 p-space-sm rounded">
+<span class="font-label-numeric-lg text-label-numeric-lg text-secondary block">Full Co-Op</span>
+<span class="font-body-sm text-body-sm text-outline">Up to 8-Player Battles</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md pt-space-sm">
+<a class="px-space-lg py-space-sm rounded bg-primary text-on-primary font-label-numeric-md text-label-numeric-md uppercase tracking-wider hover:bg-primary-fixed transition-colors flex items-center gap-space-xs" href="#card-stronghold-de">
+<span>View Definitive Editions</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<span class="font-label-tactical text-label-tactical text-outline uppercase tracking-wider">Available on Steam &amp; GOG</span>
+</div>
+</div>
+<!-- Visual Media Cards Split -->
+<div class="lg:col-span-5 grid grid-cols-2 gap-space-md">
+<div class="group relative rounded overflow-hidden bg-surface-container-high shadow-lg">
+<img class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Definitive Edition gameplay box cover featuring high resolution stone castle walls with archers firing fire arrows, English knights charging into breach, polished 4K isometric grand strategy medieval aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRsBPV-d5OHQts5DTal-rQyDjIe6a-ps9E-vnigZmc9UQEhFwTm23IaOAFkh4lM-F0LYV_6ChU-BnLO8tQ2y11JHJ1gn5d2Cm9Uaj8NU28Sh_pdjiD2s6MH8h9kQtD_2OiDO69KHLug_wu4XJHryo5lHA-gyArSX6gARK6Ju47snzd1Lh5iYABIgQm6Tgm4dqO_sqhrYQV1uOgyO1tF7hBAprNC98SBg_F9He0RXQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-space-sm">
+<span class="font-label-tactical text-label-tactical uppercase text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Released Nov 2023</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">Stronghold: DE</h3>
+</div>
+</div>
+<div class="group relative rounded overflow-hidden bg-surface-container-high shadow-lg">
+<img class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Crusader Definitive Edition anticipation key art showing Middle Eastern desert citadel, Saladin palace gardens, siege towers approaching sandy battlements, golden warm desert sun." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVHvuJHoHsOdcDzDp3M8ic2eJ1UEo2ChnuQ3Llr3UgvPIi2jBah652ge7cE9jaNHmCbX885HIGaMmvkFoUkYgD3gw0hKaPQ5OVPTngENUC0zu6qGhFITs7W4JZw_T9j4IcX-cJp9zCEHw9EgGvYo5X6KWjOATfNWmTL31C__fljUjGOU2MYZwiVtJpxI8OGRKupIujYrGaZNE0_Csi_Z_iA9kEUTlhpuHbFF7GBT8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-space-sm">
+<span class="font-label-tactical text-label-tactical uppercase text-tertiary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Wishlist Active</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">Crusader: DE</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- INTERACTIVE FILTER & SEARCH SYSTEM -->
+<!-- ========================================== -->
+<section class="max-w-7xl mx-auto px-gutter pt-space-lg pb-space-sm w-full" id="games-catalog">
+<div class="flex flex-col gap-space-md bg-surface-container-low p-space-lg rounded-xl shadow-xl">
+<!-- Upper Search and Count Bar -->
+<div class="flex flex-col lg:flex-row items-center justify-between gap-space-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">library_books</span>
+            The Complete Franchise Vault
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Explore all 11 Firefly Studios historical releases spanning 2001 to 2024.
+          </p>
+</div>
+<div class="flex items-center gap-space-md w-full lg:w-auto">
+<!-- Live Search Input -->
+<div class="relative w-full lg:w-80">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline text-[20px] pointer-events-none">filter_alt</span>
+<input class="w-full bg-surface-container-high text-on-surface placeholder:text-outline text-body-sm font-body-sm pl-11 pr-space-md py-2.5 rounded focus:outline-none focus:bg-surface-container-highest transition-colors" id="gameCatalogSearch" placeholder="Filter by title, year, era..." type="text"/>
+</div>
+<!-- Sort Select -->
+<div class="relative shrink-0">
+<select class="bg-surface-container-high text-on-surface font-label-numeric-md text-label-numeric-md px-space-md py-2.5 rounded pr-8 appearance-none focus:outline-none cursor-pointer" id="gameCatalogSort">
+<option value="release-desc">Release Date (Newest First)</option>
+<option value="release-asc">Release Date (Oldest First)</option>
+<option value="title-asc">Alphabetical (A - Z)</option>
+<option value="price-free">Price: Free &amp; Demos First</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-sm top-1/2 -translate-y-1/2 pointer-events-none text-outline text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Quick Filter Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 pt-space-xs" id="filterPillsContainer">
+<button class="filter-pill active px-space-md py-1.5 rounded font-label-tactical text-label-tactical uppercase tracking-wider whitespace-nowrap bg-primary text-on-primary transition-colors" data-filter="all">
+          All Games (11)
+        </button>
+<button class="filter-pill px-space-md py-1.5 rounded font-label-tactical text-label-tactical uppercase tracking-wider whitespace-nowrap bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-filter="free">
+          Free to Play &amp; Demos (3)
+        </button>
+<button class="filter-pill px-space-md py-1.5 rounded font-label-tactical text-label-tactical uppercase tracking-wider whitespace-nowrap bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-filter="paid">
+          Paid / Full Releases (8)
+        </button>
+<button class="filter-pill px-space-md py-1.5 rounded font-label-tactical text-label-tactical uppercase tracking-wider whitespace-nowrap bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-filter="crusader">
+          Crusader Series (4)
+        </button>
+<button class="filter-pill px-space-md py-1.5 rounded font-label-tactical text-label-tactical uppercase tracking-wider whitespace-nowrap bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-filter="classic">
+          Classic 2D Era (5)
+        </button>
+<button class="filter-pill px-space-md py-1.5 rounded font-label-tactical text-label-tactical uppercase tracking-wider whitespace-nowrap bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors" data-filter="modern">
+          Modern 3D &amp; Warlords (6)
+        </button>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- COMPREHENSIVE FRANCHISE CATALOG (11 CARDS) -->
+<!-- ========================================== -->
+<section class="max-w-7xl mx-auto px-gutter py-space-lg w-full">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg" id="gamesCatalogGrid">
+<!-- CARD 1: Stronghold (2001) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="9.99" data-series="classic" data-title="Stronghold 2001 Classic" data-type="paid" data-year="2001">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Original Stronghold 2001 classic video game cover banner, showing the Pig, Snake, Wolf, and Rat lords, medieval English keep with granaries, stone quarries and peasants harvesting wheat in 2D isometric view." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuff8hgiXzQ7a0vTzPE7kbCrMLOTngP-HTKw7FdOdqirnvjOBDdicPhJ547E6NgmfEIkDpCqcLuQGDzF7Z2Am1cB8d7JaMFPwUXCFVeHLibUKjYv7CNVsIorwDYC0zG9iZkevXRzcVhhx-LgcZnvflpHo2XiIqJFNCYVi2v97fgNbs3ALuCW7TnyMhr-MMJ8Nbl21GhO8Wvqs41e9FNLHHauRVPaj_A4AHb9BorNM"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2001
+            </div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-on-surface-variant font-label-tactical text-label-tactical uppercase">
+              BAFTA Nominee
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-tertiary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Castle Sim</span>
+<span class="text-on-surface-variant font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Classic RTS</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold (Classic)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The groundbreaking historical castle builder. Crowned by British awards for authentic medieval supply chains, peasant popularity, and siege warfare.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 7/10/11</span>
+<span>DX9 Compatible</span>
+<span>800 MB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$9.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">GOG</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 2: Stronghold Crusader (2002) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="9.99" data-series="crusader classic" data-title="Stronghold Crusader 2002" data-type="paid" data-year="2002">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Crusader 2002 desert skirmish artwork featuring King Richard the Lionheart and Sultan Saladin in front of a grand desert oasis fortress with archers on high crenellated towers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq_u4XFa5LngR9M2ByA5mbbgBBP00VTyAR6n2MXKKLiwHf066Mn14AhGIx4LMUM-C2LPLMX0_KR6fEo270jx3jBvG1Xc_r4XM1kuVw_4R_cfF79-ERYckeCYve7mamxwOC6tYrHPLB7-0z05cowNuMklPWnkB0FHWw-X_HyO8e09b0sQRntKo3NcTkp8EPMqyzako0GqyR8P3m8bQzP1pbexErtAoEyjCWaGhjYR4"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2002
+            </div>
+<div class="absolute top-2 right-2 bg-primary-container text-on-primary-container px-2 py-0.5 rounded font-label-tactical text-label-tactical uppercase">
+              Fan Legend #1
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-primary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Desert War</span>
+<span class="text-tertiary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Skirmish Trail</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold Crusader</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The quintessential desert real-time strategy titan. Wage war against Saladin, The Caliph, and The Lionheart across legendary 50-mission skirmish trails.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 7/8/10/11</span>
+<span>DX9 Compatible</span>
+<span>850 MB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$9.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">GOG</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 3: Stronghold 2 (2005) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="14.99" data-series="modern" data-title="Stronghold 2 2005" data-type="paid" data-year="2005">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold 2 Steam Edition banner showcasing medieval tournament jousting arena, gong farmers, medieval justice with gallows and pillories, fully rendered 3D castle walls and banquet halls." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7mgfNDsopPep92XasqOoQuWYiqp3wRoquybTWZdvM3e4dd4StGIIRDQvJ60OELcFfHYTFPslE2nj1o8c1XhJ3QWFM2_iW2Anx0fvEoR75g0_Qe0m-I7_SoWSahKmPWRA-akiQKLUNQHNOMZkVa3VVuPqkiEeufXAjFUVzXViROBBHbHEUQRXnP01f5WdpEchpUwMDCNITe0xKJCwtS18gilg8U6_aNwnd5nsPK1A"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2005
+            </div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-on-surface-variant font-label-tactical text-label-tactical uppercase">
+              Full 3D Sim
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-tertiary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Court Life</span>
+<span class="text-on-surface-variant font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Crime &amp; Law</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold 2 (Steam Edition)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The franchise leaps into 3D! Manage waste disposal, crime &amp; tortures, grand feasts, and spectacular jousting tournaments alongside full sieges.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 7/10/11</span>
+<span>DX9.0c</span>
+<span>3 GB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$14.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 4: Stronghold Legends (2006) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="14.99" data-series="modern" data-title="Stronghold Legends 2006" data-type="paid" data-year="2006">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Legends game banner featuring mythical King Arthur with Excalibur, Count Dracula over Transylvanian castles, ice giants, breathing dragons, and Siegfried fighting mythological beasts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpjtO2Pjypcz4UX2csDqOBlGAE-M2rTjbFUU7q8pikIlFKDaDR8zUcoL_JREHz15v0H24Qb_Ta7CG7bcten1BQbFfji8dbmiJRBK1fozv0ll3bofVQdCkNlzlpLY6cGJ7Q2PT18r6cH03f0ai0rZCHZmVnsAIObQh6rRlOKp0kOrqUZcAhpAgLBWgFKsrvwMeyP2CAdmbqsUH4V_OZle8hKBCiGp7RtowHktW6bGw"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2006
+            </div>
+<div class="absolute top-2 right-2 bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded font-label-tactical text-label-tactical uppercase">
+              Mythology
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-secondary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Dragons &amp; Magic</span>
+<span class="text-on-surface-variant font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Arthur &amp; Vlad</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold Legends</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lead 3 distinct historical myth campaigns: King Arthur and his Camelot Knights, the frozen lands of Siegfried, and the vampiric hordes of Vlad Dracula.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 7/10/11</span>
+<span>DX9.0c</span>
+<span>3 GB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$14.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 5: Stronghold Crusader Extreme (2008) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="9.99" data-series="crusader classic" data-title="Stronghold Crusader Extreme 2008" data-type="paid" data-year="2008">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Crusader Extreme key art showcasing a massive battle with 10000 units on screen, tactical reinforcement powers, desert siege armies colliding under heavy trebuchet barrage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtca1sorhWgcRj5Fl3pKyGnTjO2KW2pU10qZnRJ21PkU72i5uD4jlmom-9RWIFy_1HHxFup1AbLaPqzXD_8sgt58zg0qzImPvEQz5gGvj7NzVk9qh0lF22HSeUJU5PZuX6a5KYNiKrFW1jkSK76MMJgMacOu4k_VxuHpiVwh-aVm6a9zhats_5ml1jXefw_6-0YF4GfBCVnWLRT0yM0zkjqvHbCWYWA2eVKy_N3e4"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2008
+            </div>
+<div class="absolute top-2 right-2 bg-error-container text-on-error-container px-2 py-0.5 rounded font-label-tactical text-label-tactical uppercase">
+              10K Units
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-primary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Massive Battles</span>
+<span class="text-on-surface-variant font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Tactical Powers</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold Crusader Extreme</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The hardcore expansion pushing unit caps to over 10,000 on battlefield, complete with dynamic commander tactical powers and an ultra-punishing trail.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 7/10/11</span>
+<span>DX9 Compatible</span>
+<span>850 MB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$9.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">GOG</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 6: Stronghold 3 (2011) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="19.99" data-series="modern" data-title="Stronghold 3 2011" data-type="paid" data-year="2011">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold 3 Gold edition key art highlighting Havok physics castle wall destruction, nocturnal night siege illumination with torches, and deep forest encampments." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2JeSsk9K7Xsw9cv_Vj_-L_IlVxFaVkOfadqWbWmxkfXmcAML0snohtN7rFn5MRJ0jlog070QGmbgbpfTCOPLkF2AobQzlDorAc1jBhx1g334RIiHHw-sgA7TRIjmPdyWTz6MpfoFofe3XbRauJhdFuomMgISjteEfOBn0hq17NJuM5IfDuIFefcT_8kMwSsjPQCNraY1U1Giw5S0hUt9gHXv7hyGy40_FNhwO1fA"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2011
+            </div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-on-surface-variant font-label-tactical text-label-tactical uppercase">
+              Physics Engine
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-tertiary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Night Sieges</span>
+<span class="text-on-surface-variant font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Destruction</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold 3 (Gold)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Introduces full physics destruction modeling and night fog-of-war sieges. The Wolf returns from the dead to terrorize the realm once more.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 7/10/11</span>
+<span>DX9.0c / Shader 3.0</span>
+<span>5 GB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$19.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 7: Stronghold Kingdoms (2012) [FREE TO PLAY] -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="0.00" data-series="modern" data-title="Stronghold Kingdoms 2012 MMO Free" data-type="free" data-year="2012">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Kingdoms grand MMO strategy game banner depicting world political map with hundreds of player-owned keeps, heraldic shields, vassal alliances and active trade wagons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl1lCI0I89Ax6qg0GayAI3lJZUCMEOo387opfAtjqkl98N0wSvgjeaaCIbjaphm6NZ2R8Vye7SvAJ346IWf1zDr1n-RgRbmeq_YDjr8S5LUWt027ZEczM_pfhuUoxAiFnu46WHD1m3686x8qaAyIisqHj_UfctbRZbMLeoHG9janV2GqN4Hv3qSyi_cYZFGVOxbXRrojdlmLqUroFjpjLj9rUSx8WuosMccE4aubE"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2012
+            </div>
+<div class="absolute top-2 right-2 bg-tertiary text-on-tertiary px-2 py-0.5 rounded font-label-tactical text-label-tactical uppercase font-bold animate-pulse">
+              100% Free to Play
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-tertiary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Grand MMO</span>
+<span class="text-primary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Persistent Realm</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold Kingdoms</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The massive persistent castle MMO. Build your village, forge political houses, trade with thousands of online lords, and rise to King of Europe.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows &amp; Mac</span>
+<span>DX9 Compatible</span>
+<span>500 MB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-tertiary">FREE TO PLAY</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Official Client</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-tertiary text-on-tertiary hover:bg-tertiary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="#free-to-play">Play Free</a>
+</div>
+</div>
+</article>
+<!-- CARD 8: Stronghold Crusader 2 (2014) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="39.99" data-series="crusader modern" data-title="Stronghold Crusader 2 2014" data-type="paid" data-year="2014">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Crusader 2 3D desert game artwork showing Bedouin assassin ambushes, whirling dust storms over an oasis castle, and heavy war elephants storming limestone gates." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrG6_xz6aHdH3LjkSK54lxOXDm0xUqQCT9DdoeKHuVs3zClct9vwPxzKmfVdR1HLdjnBD1hR3j5W49_CeaSJuZKa1l9QwBqykUx3cZEi68pUUatsR6HpJVJ7r4pPIrO2lTQf-QjK0-oxr21crULpGXNHQVwlaABzwuCZ5hEmWVxCmCvQoYZc1EUpwedjpatekDIFAyjiPmeyxXGvHWgfrTsv-GNv0jAjB4ma8CQZo"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2014
+            </div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-on-surface-variant font-label-tactical text-label-tactical uppercase">
+              3D Desert RTS
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-primary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Arabian Factions</span>
+<span class="text-on-surface-variant font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Dynamic Weather</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold Crusader 2</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Return to the deserts in full 3D. Control unique Bedouin and Crusader units, hire Arabian mercenaries, and weather desert locust swarms.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 7/8/10/11</span>
+<span>DirectX 11</span>
+<span>4 GB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$39.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">GOG</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 9: Stronghold: Warlords (2021) -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="39.99" data-series="modern" data-title="Stronghold Warlords 2021" data-type="paid" data-year="2021">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Warlords video game banner highlighting historic East Asian castles, gunpowder fire lances, Japanese samurai, Chinese siege ladders, and Mongol cavalry banners." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2QHurK5lRCY3heXvI45K2SLI-1q-C3v42QGxtj0EXlDToLwbL-hNGau3X44Nvqi59RkqnpUl0hlG4FO5clGISH1PKp2dsE73TWi3N_8ARsgrKWig_DcHkh_dEuWWLdSPd6MeTpgPN057Qo6kW-QVutzJ2hDHBTF_OsJE-d7p2cQRSDpduwstxXUqfhUyCSNWKpMgi8RYoItKx9M79S69twhf-2_2CYG4Lhkuagp8"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2021
+            </div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-tactical text-label-tactical uppercase">
+              East Asian Era
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-secondary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Gunpowder</span>
+<span class="text-on-surface-variant font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Warlords System</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold: Warlords</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Travel to East Asia to recruit, upgrade, and command AI warlords on the battlefield. Relive historic sieges across China, Japan, Vietnam, and Mongolia.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 8/10/11</span>
+<span>DirectX 11</span>
+<span>10 GB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$39.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">GOG</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Specs &amp; Info</button>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 10: Stronghold: Definitive Edition (2023) -->
+<article class="game-card flex flex-col justify-between bg-surface-container rounded-lg overflow-hidden shadow-2xl group transition-all duration-300" data-price="14.99" data-series="classic" data-title="Stronghold Definitive Edition 2023 4K" data-type="paid" data-year="2023" id="card-stronghold-de">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Definitive Edition high-definition game cover with gold medieval trim, remastered sprites, burning pitch cauldrons, archers on towers, and British heraldic lions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQpGv3mcPHilZmWBWI4s7L1mCLK_kBp2kbbUjl2kO2lruRdd_XupHWHlH_tLmna7g13A1q82Tq9CazRFG4BI_f2yYytY8YEHq7ks5Rf5NaBwddM-EOIgqTkiQTnIxsnVYDXXukV-tkpmwvogYquk4ePj5dxOJvVCYVA1K4rWAYRmCciI6bmLKeSSKpBntoibPSQaxwdaxiOHCeAAtq2ALmWLJ2b5kyCyN-YW-PmjU"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-primary font-label-numeric-md text-label-numeric-md">
+              2023
+            </div>
+<div class="absolute top-2 right-2 bg-primary text-on-primary px-2 py-0.5 rounded font-label-tactical text-label-tactical uppercase font-bold">
+              Official Remaster
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-primary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">4K Remaster</span>
+<span class="text-tertiary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">14 New Missions</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mt-1">Stronghold: Definitive Edition</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The definitive upgrade of the game that started it all. Rebuilt graphics using original source animations, Steam Workshop, co-op multiplayer, and new campaigns.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 10/11</span>
+<span>DirectX 11</span>
+<span>4 GB Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">$14.99</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam</span>
+<span class="text-tertiary font-label-tactical text-label-tactical">Free Demo Available</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<a class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-tertiary font-label-numeric-md text-label-numeric-md transition-colors text-center" href="#free-to-play">Try Demo</a>
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Buy Now</a>
+</div>
+</div>
+</article>
+<!-- CARD 11: Stronghold Crusader: Definitive Edition -->
+<article class="game-card flex flex-col justify-between bg-surface-container-low rounded-lg overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300" data-price="19.99" data-series="crusader" data-title="Stronghold Crusader Definitive Edition Upcoming Remaster" data-type="paid" data-year="2025">
+<div>
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stronghold Crusader Definitive Edition concept key art showcasing desert fortress with palm trees, Arabian swordsmen on parapets, golden sands, and blazing trebuchet projectiles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM8d-Izkl-_zOST8_MPYTVgFZsJTZDzRL17gHd5QbPG80lUENDSqxlAe8UZNVixAfxNXVqLx8u7EQJZ96VwsJJMTUAiPXXnHRtJ0Iw1IqLMRGAx6jR9ohTUE4JaAFnWPWW4P3JFQmfi_kYRw4vaPM15TaymVrJMkTB4AoiDA4BR2TPycL5fME9O8Qc0tk0k5hW8eXteFAfDhBBoFHB5iBXqTGHIEfCIcu_neDJXik"/>
+<div class="absolute top-2 left-2 bg-surface-container-lowest/90 px-2 py-0.5 rounded text-tertiary font-label-numeric-md text-label-numeric-md">
+              Wishlist
+            </div>
+<div class="absolute top-2 right-2 bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded font-label-tactical text-label-tactical uppercase">
+              Announced Next
+            </div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="text-tertiary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Upcoming</span>
+<span class="text-primary font-label-tactical text-label-tactical uppercase bg-surface-container-high px-1.5 py-0.5 rounded">Steam Workshop</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 group-hover:text-primary transition-colors">Stronghold Crusader: DE</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The most anticipated desert siege remaster. Slated to bring 4K visual fidelity, integrated cross-region multiplayer netcode, and new historical skirmish tracks.</p>
+<div class="bg-surface-container-high/60 p-space-xs rounded font-label-tactical text-label-tactical text-outline flex items-center justify-between mt-space-xs">
+<span>Windows 10/11</span>
+<span>DirectX 11/12</span>
+<span>TBA Storage</span>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-outline">TBA / Wishlist</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="bg-surface-container-highest px-2 py-0.5 rounded">Steam Hub</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-sm py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md transition-colors text-center">Follow News</button>
+<a class="px-space-sm py-2 rounded bg-surface-container-highest hover:bg-surface-bright text-primary font-label-numeric-md text-label-numeric-md transition-colors text-center font-bold" href="https://store.steampowered.com" rel="noopener" target="_blank">Wishlist</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- DEDICATED 'PLAY STRONGHOLD FOR FREE' HUB -->
+<!-- ========================================== -->
+<section class="max-w-7xl mx-auto px-gutter py-space-xl w-full" id="free-to-play">
+<div class="bg-surface-container-low rounded-xl p-space-lg lg:p-space-xl shadow-2xl flex flex-col gap-space-xl">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="inline-flex items-center gap-space-xs text-tertiary font-label-tactical text-label-tactical uppercase tracking-wider mb-1">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+            Legitimate &amp; 100% Free Access
+          </div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface">
+            Play Stronghold For Free
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+            Jump into medieval warfare without spending a penny. Access verified official demos, community trials, and the award-winning free MMO castle builder.
+          </p>
+</div>
+<!-- 100% Authorized & Legal Security Callout Box -->
+<div class="p-space-md rounded bg-surface-container-high/90 max-w-md shadow-md">
+<div class="flex items-center gap-space-sm text-primary mb-1">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+<span class="font-label-numeric-md text-label-numeric-md uppercase font-bold text-on-surface">100% Authorized &amp; Legal</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline">
+            All download conduits direct strictly to official Steam, GOG, and Firefly Studios servers. Zero pirated binaries, repack files, or malware risks.
+          </p>
+</div>
+</div>
+<!-- Free Offerings Showcase Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- FREE ITEM 1: Kingdoms Full Game -->
+<div class="bg-surface-container p-space-md rounded flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="relative rounded overflow-hidden aspect-video bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Stronghold Kingdoms free to play grand strategy MMO banner showing castle village construction, crop fields, and hundreds of interactive fiefdoms on world map." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBavpwM14IX64PHq58nluqo4SbBUW8ZhZ0FRfkvtfWsA2IzyH94NFkqcHNKPVEjqyvGYdQhnEuQ_I34XU-a3cO1QJ27ZX-X63BtVWtmPHRUoztBADLnT3Q2U1_lyHSXg2yJ9z2ZtLFQipgbFsysCjin-Bb5R_kclUYf7P-lbVDFWdXE6yt_lt-ZRy4CLXhuv8tnh_2ycPDdoa8oXaGNi6sM5UApFVwtIsEKlldPh1g"/>
+<span class="absolute bottom-2 left-2 bg-tertiary text-on-tertiary font-label-tactical text-label-tactical uppercase px-2 py-0.5 rounded font-bold">
+                Full Game F2P
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Stronghold Kingdoms</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The entire persistent multiplayer castle simulation is completely free to play. Form factions, trade goods, and battle real lords.</p>
+<ul class="font-body-sm text-body-sm text-outline flex flex-col gap-1">
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-tertiary">check</span> Unlimited playtime</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-tertiary">check</span> Cross-platform Windows &amp; Mac</li>
+</ul>
+</div>
+<a class="mt-space-md w-full py-2.5 rounded bg-tertiary text-on-tertiary font-label-numeric-md text-label-numeric-md font-bold uppercase tracking-wider text-center hover:bg-tertiary-fixed transition-colors flex items-center justify-center gap-space-xs" href="https://store.steampowered.com" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Free on Steam</span>
+</a>
+</div>
+<!-- FREE ITEM 2: Definitive Edition Demo -->
+<div class="bg-surface-container p-space-md rounded flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="relative rounded overflow-hidden aspect-video bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Stronghold Definitive Edition official trial gameplay screenshot showing Siege of the Castle trial mission with archers defending castle keep in crisp 4K remastered visuals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL7YzR0o0bwOHOWn3OyMcazxqdCjyT_-I50q2VCcEbf54ScgFeQCowkMUOhWx8gyh1QypltaJ5nCCcRG2zmACGtg2ly09MO99Ik2T0GVs2BeVw7xoTVfirr05RqIIAK0aJ1LsNJUjJ78A5BoEj_kMaTmrORnMakHTMUlOaKYDBVSnHpOp3RJqlvgMkHaj3Dae_qzgsgKNfOkUHGbOSQDLZe8OGKLYwORDDHk_YXh8"/>
+<span class="absolute bottom-2 left-2 bg-primary text-on-primary font-label-tactical text-label-tactical uppercase px-2 py-0.5 rounded font-bold">
+                Official Steam Demo
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Stronghold: DE (Trial)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Play the authentic Siege of the Castle trial mission and the original campaign prologue with remastered graphics and full audio fidelity.</p>
+<ul class="font-body-sm text-body-sm text-outline flex flex-col gap-1">
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">check</span> 2 Full campaign trial scenarios</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">check</span> Includes 4K asset pipeline test</li>
+</ul>
+</div>
+<a class="mt-space-md w-full py-2.5 rounded bg-primary text-on-primary font-label-numeric-md text-label-numeric-md font-bold uppercase tracking-wider text-center hover:bg-primary-fixed transition-colors flex items-center justify-center gap-space-xs" href="https://store.steampowered.com" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Play Official Demo</span>
+</a>
+</div>
+<!-- FREE ITEM 3: Crusader Classic Sample -->
+<div class="bg-surface-container p-space-md rounded flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="relative rounded overflow-hidden aspect-video bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Stronghold Crusader Classic demo sample screenshot showing oasis skirmish against The Rat and The Snake in vintage 2002 desert warfare graphics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ4_f5nutvNOgONJhcWgSzthO6q9Sro6OMK8hJ6jVwsioid1ewRiXrpXGzvCmx28ZatS9EouQ65nTYGjpEMgY1dmoH4AUXfWjrjlRaV5sK0UKZw8gasJfSWex_aVcgsHXfl5TzfUulXR17LoK26bCZYAsFetWjI3ytm_Zojrgs_uP9B9G3CBk47TKFmedXo6UU9B3nkkB-f9tbF5uStNiCzcYVqemZQDwhSEWa8tg"/>
+<span class="absolute bottom-2 left-2 bg-surface-container-high text-on-surface font-label-tactical text-label-tactical uppercase px-2 py-0.5 rounded font-bold">
+                Archival Sample
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Crusader Desert Demo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The original historical trial version released in 2002. Contains 3 skirmish maps against early AI opponents and the Castle Sandbox builder.</p>
+<ul class="font-body-sm text-body-sm text-outline flex flex-col gap-1">
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">check</span> 3 Classic Skirmish Maps</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">check</span> Freebuilder mode unlocked</li>
+</ul>
+</div>
+<a class="mt-space-md w-full py-2.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-numeric-md text-label-numeric-md font-bold uppercase tracking-wider text-center transition-colors flex items-center justify-center gap-space-xs" href="https://fireflyworlds.com" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+<span>Firefly Archival Link</span>
+</a>
+</div>
+</div>
+<!-- Quick Installation & Setup Guide Card -->
+<div class="p-space-md rounded bg-surface-container-highest/70 flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded bg-surface-container-low flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[28px]">terminal</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Setup &amp; Launcher Requirements</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Steam or official Firefly client required. Modern titles run natively on 64-bit Windows 10 &amp; 11 with DirectX 11 or higher.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<a class="px-space-md py-2 rounded bg-surface-container-low hover:bg-surface-container font-label-tactical text-label-tactical uppercase tracking-wider text-on-surface transition-colors" href="#">
+            Installation FAQ
+          </a>
+<a class="px-space-md py-2 rounded bg-surface-container-low hover:bg-surface-container font-label-tactical text-label-tactical uppercase tracking-wider text-on-surface transition-colors" href="#">
+            Compatibility Patch
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- REALM DISPATCH: NEWS TICKER & GUIDES -->
+<!-- ========================================== -->
+<section class="max-w-7xl mx-auto px-gutter pb-space-xl w-full">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Card: Latest Patch Notes -->
+<div class="bg-surface-container-low p-space-md rounded-lg shadow-lg flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-tactical text-label-tactical uppercase text-primary">Patch Dispatch</span>
+<span class="font-label-tactical text-label-tactical">Dec 18, 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Definitive Edition Update v1.3.2</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Includes custom multiplayer sync optimizations, enhanced gatehouse pathfinding, and full localization tweaks for Spanish &amp; Polish scribes.</p>
+</div>
+<a class="mt-space-md text-primary hover:text-primary-fixed font-label-tactical text-label-tactical uppercase tracking-wider inline-flex items-center gap-1" href="#">
+<span>Read Full Changelog</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Card: Mapmaker Contest Highlights -->
+<div class="bg-surface-container-low p-space-md rounded-lg shadow-lg flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-tactical text-label-tactical uppercase text-tertiary">Steam Workshop</span>
+<span class="font-label-tactical text-label-tactical">Active Event</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Winter Citadel Map Contest</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Over 140 bespoke player maps submitted. Download the top voted community fortress pack featuring "The Eagle's Eyrie" and "Iron Mountain Gorge".</p>
+</div>
+<a class="mt-space-md text-tertiary hover:text-tertiary-fixed font-label-tactical text-label-tactical uppercase tracking-wider inline-flex items-center gap-1" href="#">
+<span>Browse Top Maps</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Card: Tactical Strategy Guides -->
+<div class="bg-surface-container-low p-space-md rounded-lg shadow-lg flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-tactical text-label-tactical uppercase text-secondary">Tactical Archive</span>
+<span class="font-label-tactical text-label-tactical">Featured Guide</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Beating the Lionheart Trail</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Master the economic build orders, mangonel wall defenses, and crossbow kill-zones required to conquer the final 10 Crusader skirmish trials.</p>
+</div>
+<a class="mt-space-md text-secondary hover:text-secondary-fixed font-label-tactical text-label-tactical uppercase tracking-wider inline-flex items-center gap-1" href="#">
+<span>Open Strategy Scroll</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Client-side Interactive Filter & Search Logic -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('gameCatalogSearch');
+      const sortSelect = document.getElementById('gameCatalogSort');
+      const filterPills = document.querySelectorAll('.filter-pill');
+      const cards = Array.from(document.querySelectorAll('.game-card'));
+      const grid = document.getElementById('gamesCatalogGrid');
+
+      let currentFilter = 'all';
+      let currentQuery = '';
+
+      function updateCatalog() {
+        cards.forEach(card => {
+          const title = card.getAttribute('data-title').toLowerCase();
+          const type = card.getAttribute('data-type');
+          const series = card.getAttribute('data-series');
+
+          const matchesQuery = !currentQuery || title.includes(currentQuery);
+          
+          let matchesFilter = true;
+          if (currentFilter === 'free') {
+            matchesFilter = (type === 'free');
+          } else if (currentFilter === 'paid') {
+            matchesFilter = (type === 'paid');
+          } else if (currentFilter === 'crusader') {
+            matchesFilter = series.includes('crusader');
+          } else if (currentFilter === 'classic') {
+            matchesFilter = series.includes('classic');
+          } else if (currentFilter === 'modern') {
+            matchesFilter = series.includes('modern');
+          }
+
+          if (matchesQuery && matchesFilter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        // Handle Sorting
+        const sortVal = sortSelect.value;
+        const visibleCards = cards.filter(card => !card.classList.contains('hidden'));
+
+        visibleCards.sort((a, b) => {
+          const yearA = parseInt(a.getAttribute('data-year') || '0', 10);
+          const yearB = parseInt(b.getAttribute('data-year') || '0', 10);
+          const priceA = parseFloat(a.getAttribute('data-price') || '0');
+          const priceB = parseFloat(b.getAttribute('data-price') || '0');
+          const titleA = a.getAttribute('data-title') || '';
+          const titleB = b.getAttribute('data-title') || '';
+
+          if (sortVal === 'release-desc') return yearB - yearA;
+          if (sortVal === 'release-asc') return yearA - yearB;
+          if (sortVal === 'price-free') return priceA - priceB;
+          if (sortVal === 'title-asc') return titleA.localeCompare(titleB);
+          return 0;
+        });
+
+        visibleCards.forEach(card => grid.appendChild(card));
+      }
+
+      // Filter Pill click handling
+      filterPills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          filterPills.forEach(p => {
+            p.classList.remove('bg-primary', 'text-on-primary');
+            p.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+          });
+          pill.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+          pill.classList.add('bg-primary', 'text-on-primary');
+
+          currentFilter = pill.getAttribute('data-filter');
+          updateCatalog();
+        });
+      });
+
+      // Search input handling
+      searchInput.addEventListener('input', (e) => {
+        currentQuery = e.target.value.toLowerCase().trim();
+        updateCatalog();
+      });
+
+      // Sort selection change
+      sortSelect.addEventListener('change', () => {
+        updateCatalog();
+      });
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest mt-space-xl"><div class="max-w-7xl mx-auto px-gutter py-space-xl grid grid-cols-1 md:grid-cols-4 gap-space-xl"><div class="md:col-span-2 flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[24px]">shield</span><span class="font-headline-sm text-headline-sm text-primary uppercase">Stronghold Gaming Hub</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">The definitive independent catalog, archival vault, and digital distribution launcher dedicated to Firefly Studios' legendary castle builder and siege warfare series.</p><div class="p-space-sm rounded bg-surface-container-low max-w-xl"><p class="font-body-sm text-body-sm text-outline"><strong class="text-on-surface-variant">Disclaimer:</strong> Stronghold Gaming Hub is an independent non-commercial community project and digital curation showcase. Stronghold, Crusader, and all related names and assets are registered trademarks of Firefly Studios. This platform is not formally affiliated with or endorsed by Firefly Studios.</p></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary uppercase">Firefly &amp; Official</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#">Firefly Studios Official</a><a class="hover:text-primary transition-colors" href="#">Verified Download Policy</a><a class="hover:text-primary transition-colors" href="#">Official Firefly Store</a><a class="hover:text-primary transition-colors" href="#">Terms of Service &amp; EULA</a><a class="hover:text-primary transition-colors" href="#">Privacy &amp; Safety Policy</a></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary uppercase">Keep Community</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-primary transition-colors flex items-center gap-space-xs" href="#"><span class="material-symbols-outlined text-[16px]">forum</span>Official Discord Hub</a><a class="hover:text-primary transition-colors flex items-center gap-space-xs" href="#"><span class="material-symbols-outlined text-[16px]">sports_esports</span>Steam Community Group</a><a class="hover:text-primary transition-colors flex items-center gap-space-xs" href="#"><span class="material-symbols-outlined text-[16px]">menu_book</span>Mapmaker Guild Archives</a><a class="hover:text-primary transition-colors flex items-center gap-space-xs" href="#"><span class="material-symbols-outlined text-[16px]">campaign</span>Tournament Dispatch</a></div></div></div><div class="bg-surface-container-low/60 py-space-md"><div class="max-w-7xl mx-auto px-gutter flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><span>© 2024 Stronghold Gaming Hub. Engineered for Lords, Marshals, and Scribes across the realm.</span><div class="flex items-center gap-space-md font-label-tactical text-label-tactical uppercase tracking-wider text-outline"><span>Tactical Build v4.82</span><span>Regional Server: Citadel-EU</span></div></div></div></footer></body></html>
